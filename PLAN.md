@@ -6,7 +6,7 @@ I started with a simple question: which car models crash the most? But counting 
 
 ## Data
 
-Everything is for Great Britain, 2021-2025. I looked for data from Bulgaria or the whole EU first but couldn't find what i need. Also the one from GB is really well structured and hold the type of that i need
+Everything is for Great Britain, 2021-2025. I looked for data from Bulgaria or the whole EU first but couldn't find what I need. Also, the one from GB is really well structured and has the type of data I need.
 
 - [Police crash records (STATS19)](https://www.gov.uk/government/statistical-data-sets/road-safety-open-data): the model, the driver, whether the car skidded or overturned, the road surface and how badly people were hurt.
 - [Registered cars](https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files): how many of each model are on the road.
