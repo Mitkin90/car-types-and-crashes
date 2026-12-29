@@ -1,8 +1,7 @@
-jupyterlab
-matplotlib
-numpy
-pandas
-pytest
-requests
-scikit-learn
-statsmodels
+jupyterlab>=4.4,<5
+matplotlib>=3.10,<4
+numpy>=2.2,<3
+pandas>=2.3,<3
+requests>=2.32,<3
+scipy>=1.15,<2
+statsmodels>=0.15,<0.16
